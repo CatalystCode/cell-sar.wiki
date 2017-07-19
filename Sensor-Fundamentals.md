@@ -9,7 +9,7 @@ This document defines a few acronyms worth knowing:
 - *IMSI*: International Mobile Subscriber Identity, the number uniquely identifying the cellular subscriber, which is encoded on the SIM card
 - *MCC*: Mobile Country Code, the 3-digit identifier specifying the country where the cell tower is located
 - *MNC*: Mobile Network Code, the 3-digit identifier specifying the unique identifier of the network being served by that signal
-- *PLMN*: Public Land Mobile Network, any wireless communications system. In this instance, we use the term "PLMN" to describe both the network itself, and the 6-digit code that identifies it
+- *PLMN*: Public Land Mobile Network, any wireless communications system. In this instance, we use the term "PLMN" to describe both the network itself, and the 6-digit code that identifies it, made up of the MCC followed by the MNC
 - *HPLMN*: Home Public Land Mobile Network, the network ID associated with the SIM card installed on the phone (first six digits of the IMSI)
 - *GSM*: Global System for Mobile communications, the network type used by the cellular sensor to locate phones. This network type is used worldwide and is supported by the majority of cellular phones in use today
 
