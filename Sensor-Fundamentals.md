@@ -24,7 +24,7 @@ This document defines a few acronyms worth knowing:
 > 
 > A high quality signal is defined by 3GPP TS 43.022 (GSM only) as a signal level above ‑85 dBm.
 
-This means that the discovery and handshake process is contingent on 2 factors; the strength of the existing network's cell phone tower, and the PLMN Our use cases for handshaking need to logically be split into 
+This means that the discovery and handshake process is contingent on 2 factors; the strength of the existing network's cell phone tower, and the preferred list of one or more PLMNs stored on the SIM card. Our use cases for handshaking need to logically be split into:
 
 ### "Zero-Signal" Case
 The original design for the cellular sensor was to operate in a zero-signal environment; an environment where the lost cell phone cannot find any signal strong enough to attempt a handshake. In this case, the signal from the cellular sensor needs only to be powerful enough to reach the cell phone. It has no special or specific configuration, and as long as the cell phone can only see the signal from the cellular sensor, it will handshake and connect.
