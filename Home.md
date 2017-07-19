@@ -9,7 +9,7 @@ This project aims to use consumer-level components to construct a cellular locat
 + A case to hold the sensor equipment (this repository will contain CAD drawings to 3D-print a case that will hold the Raspberry Pi 3B and bladeRF x40)
 
 ### Software (this repository)
-+ Fork of [YateBTS](https://yatebts.com/) (which includes bladeRF x40 patches from [EvilBTS](https://www.evilsocket.net/2016/03/31/how-to-build-your-own-rogue-gsm-bts-for-fun-and-profit/))
++ Fork of [YateBTS](https://yatebts.com/) (which includes bladeRF x40 patches from [EvilBTS](https://www.evilsocket.net/2016/03/31/how-to-build-your-own-rogue-gsm-bts-for-fun-and-profit/) and [SubversiveBTS](https://blog.strcpy.info/2016/04/21/building-a-portable-gsm-bts-using-bladerf-raspberry-and-yatebts-the-definitive-guide/))
 + Cellular tracking automation scripts for YateBTS (JavaScript)
 + Controller/pilot application for DJI drone
 + Integration application for linking YateBTS telemetry with the DJI controller
