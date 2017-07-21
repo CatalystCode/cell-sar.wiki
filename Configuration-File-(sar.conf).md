@@ -15,7 +15,7 @@ loud_sms=true
 country_code=1
 
 ; Phone number the sensor identifies itself as when communicating with cell phones
-sensorPhoneNumber=1234
+sensor_phone_number=1234
 
 ; Configuration of specific IMSIs. Each section describes an IMSI value and its configuration 
 ; within the Search And Rescue engine.
