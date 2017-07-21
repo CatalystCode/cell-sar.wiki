@@ -14,13 +14,8 @@ loud_sms=true
 ; Country code the radio is transmitting in
 country_code=1
 
-; Selected IMSI and MSISDN ('phone number') of the sensor when communicating with cell phones
-droneRootImsi=sar_imsi
-droneRootMsisdn=1234
-
-; NAS Node Selection Function configuration (defaults should be ok)
-nnsf_bits=8
-nnsf_node=123
+; Phone number the sensor identifies itself as when communicating with cell phones
+sensorPhoneNumber=1234
 
 ; Configuration of specific IMSIs. Each section describes an IMSI value and its configuration 
 ; within the Search And Rescue engine.
