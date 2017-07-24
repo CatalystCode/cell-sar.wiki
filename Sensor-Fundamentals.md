@@ -1,5 +1,3 @@
-# Cellular Sensor Fundamentals
-
 The heart of the system is the automation around the bladeRF x40 transceiver. This device acts as the radio hardware for YateBTS to run a cellular site. When the drone flies overhead of a person who is lost and away from sufficient cell phone reception, the lost person's cell phone will see an active, usable signal that is strong enough to negotiate with. The cellular sensor will accept connections from any phone not belonging to the Search and Rescue teams, allowing this cell phone to connect successfully. At this point, the sensor will begin sending polled signal strength data to the drone pilot for the connected phone, which can be used to isolate the person's position for Search and Rescue teams to converge upon.
 
 ## Alphabet Soup
