@@ -1,4 +1,3 @@
-# Yate JavaScript Engine Limitations
 Below are some common patterns, syntax, and usage in ES6 JavaScript that do not work as expected in Yate's JavaScript implementation.
 
 ### 1: No floating point declarations
