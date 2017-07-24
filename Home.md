@@ -2,7 +2,7 @@ This project aims to use consumer-level components to construct a cellular locat
 
 **This project is presently still in an alpha phase. While the code and designs are made publicly available for ambitious developers, improvements are still being made every day, and this software, as-is, may not be adequate for mainstream use.**
 
-### Hardware
+### [Hardware](https://github.com/CatalystCode/cell-sar/wiki/Hardware-Setup)
 + A [Raspberry Pi 3](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/) or better/similar
 + A [Nuand bladeRF x40](https://www.nuand.com/blog/product/bladerf-x40/)
 + A drone or other device to transport the sensor hardware (the controller/pilot software is originally built for the DJI Matrice 100 and 600 models)
