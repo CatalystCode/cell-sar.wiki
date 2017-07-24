@@ -1,5 +1,3 @@
-# Cellular Search and Rescue
-
 This project aims to use consumer-level components to construct a cellular location sensor for use by Search and Rescue teams to find people who are lost in areas with little to no cellular reception.
 
 ### Hardware
