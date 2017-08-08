@@ -37,3 +37,12 @@ Below are some common patterns, syntax, and usage in ES6 JavaScript that do not 
       "b": subscriber.tmsi,    // leave this comma off
    };
    ```
+
+### 4: No try...catch
+
+   This javascript implementation does not support the `try...catch` structure.
+
+### 5: JSON.stringify
+
+   Normally, this will work, but any javascript objects with a dedicated underlying C++ module may not behave as expected.
+   For example, the `Message` object's values will not be shown in the output unless they are added in the javascript environment.
