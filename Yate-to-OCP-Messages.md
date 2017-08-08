@@ -1,0 +1,94 @@
+Messages communicated from Yate to the OCP are transmitted through a POSIX message queue. The messages are passed as strings of bytes in a JSON format with the following structure:
+
+```
+{
+   "type": [TYPE],
+   "time": 1502225896,
+   "data": {
+      ...
+   }
+}
+```
+
+`TYPE` is a string that lets the OCP know what information is included in the data block. Some examples are `phy`, `ybts`, and `status`.
+
+## Example Messages
+
+### type == "phy"
+
+Sent when yate receives a measurement of a set of physical information for a handset including signal strength measurements.
+
+```
+{
+   "type": "phy",
+   "time": 1502225896,
+   "data": {
+      "IMSI": 111222333444555,
+      "TMSI": "007b0001",
+      "TA": "3",
+      "TE": "0.000",
+      "UpRSSI": "0",
+      "DnRSSIdBm": "-48"
+   }
+}
+```
+
+<dl>
+  <dt>IMSI</dt> <dd>A unique identifier for the handset.</dd>
+  <dt>TMSI</dt> <dd>A secondary identifier used by a BTS that is dynamically allocated to handsets as they join the network.</dd>
+  <dt>TA</dt> <dd>Timing Advance</dd>
+  <dt>TE</dt> <dd>?</dd>
+  <dt>UpRSSI</dt> <dd>Received Signal Strength Indicator</dd>
+  <dt>DnRSSIdBm</dt> <dd></dd>
+</dl>
+
+### type == "status"
+
+A message sent periodically as a heartbeat. The `data` object holds status information about the yate engine and javascript automation component.
+
+```
+{
+   "type": "status",
+   "time": 1502225896,
+   "data": {
+      "engineStarted": true,
+      "radio": {
+         "stopped": false,
+         "stoppedReason": "RadioDisconnect"
+      },
+      "subscribers": [
+         {
+            "imsi": 111222333444555,
+            "tmsi": "007b0001",
+            "msisdn": 7212248
+         }
+      ],
+      "pendingSMSs": 3
+   }
+}
+```
+
+<dl>
+  <dt>engineStarted</dt><dd>whether or not the yate engine started up successfully.</dd>
+  <dt>radio.stopped</dt><dd>if true, something went wrong with the radio and it is no longer functional.</dd>
+  <dt>radio.stoppedReason</dt><dd>a short string explaining why the radio stopped</dd>
+  <dt>subscribers</dt><dd>an array of subscribers with their `imsi`, `tmsi`, and `msisdn` (phone number on the network).
+  <dt>pendingSMSs</dt><dd>the number of SMS messages in an internal queue that are waiting to be sent.<dd>
+</dl>
+
+### type == "ybts"
+
+Sent when yatebts triggers certain events. This is information that could be important for logging and diagnostic purposes, but may not represent a global state that is easily maintained and packaged with the "status" message type.
+
+```
+{
+   "type": "ybts",
+   "time": 1502225896,
+   "data": {
+      "type": [YBTS_TYPE],
+      ...
+   }
+}
+```
+
+Each `data` object in these messages have their own internal `type` that represents the kind of yatebts message that was raised. Extra information is put in the `data` object based on this type.
