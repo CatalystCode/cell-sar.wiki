@@ -92,3 +92,35 @@ Sent when yatebts triggers certain events. This is information that could be imp
 ```
 
 Each `data` object in these messages have their own internal `type` that represents the kind of yatebts message that was raised. Extra information is put in the `data` object based on this type.
+
+#### Extra data fields when data.type == "timeout"
+
+<dl>
+  <dt>for</dt> <dd>what the timeout occurred for. either "heartbeat" or "handshake"</dd>
+</dl>
+
+#### Extra data fields when data.type == "stopnotification"
+
+<dl>
+  <dt>restarting</dt> <dd>boolean, whether or not the yate engine will restart on its own. If this is false, then the drone will likely need to be brought to the ground.</dd>
+  <dt>reason</dt> <dd>the reason that yate sent the stop notificaiton.</dd>
+</dl>
+
+### type == "sms"
+
+Sent when a phone in the network sends and sms to the drone's msisdn (a special number in the javascript automation that represents the drone). This allows the lost phone to communicate information to the SAR team.
+
+```
+{
+   "type": "sms",
+   "time": 1502225896,
+   "data": {
+      "subscriber": {
+         "imsi": 111222333444555,
+         "tmsi": "007b0001",
+         "msisdn": 7212248
+      },
+      "msg": "Hello, this is a message from a handset!"
+   } 
+}
+```
