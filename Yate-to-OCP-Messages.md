@@ -124,3 +124,28 @@ Sent when a phone in the network sends and sms to the drone's msisdn (a special 
    } 
 }
 ```
+
+### type == "sms_failed"
+
+Sent when a sms fails to send and gives information on why it may have failed. This is sent for both loud and silent SMS messages. Silent SMS messages are not retried since they are regularly sent anyways, but loud SMS messages are (with the exception of the loud debug versions of silent SMS messages).
+
+The `data` object will be slightly different based on whether or not the sms was silent 
+
+```
+{
+   "type": "sms_failed",
+   "time": 1502225896,
+   "data": {
+      "to_imsi": 111222333444555,
+      "error": "postdialdelay",
+      "reason": "postdialdelay",
+      
+      "silent": "true",
+      "silentSMSCount": 8
+      /* ---- OR ---- */
+      "silent": "false",
+      "from_imsi": 555444333222111,
+      "text": "This is the message text"
+   }
+}
+```
