@@ -1,4 +1,4 @@
-Messages communicated from Yate to the OCP are transmitted through a POSIX message queue. The messages are passed as strings of bytes in a JSON format with the following structure:
+Messages communicated from Yate to the OCP are transmitted through a POSIX message queue named `/yate2ocp`. The messages are passed as strings of bytes in a JSON format with the following structure:
 
 ```
 {
