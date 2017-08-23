@@ -11,9 +11,9 @@
 
 # Configuration
 * [Required Configuration Options]()
-* [Search and Rescue Configuration (sar.conf)]()
-* [YateBTS Configuration (ybts.conf)]()
-* [OCP Configuration (UserConfig.txt)]()
+* [Search and Rescue Configuration (sar.conf)](https://github.com/CatalystCode/cell-sar/wiki/SAR-Configuration-File)
+* [YateBTS Configuration (ybts.conf)](https://github.com/CatalystCode/cell-sar/wiki/YBTS-Configuration-File)
+* [OCP Configuration (UserConfig.txt)](https://github.com/CatalystCode/cell-sar/wiki/OCP-Configuration-File)
 
 # Usage
 * [Pre-Flight Checklist]()
@@ -22,8 +22,8 @@
 * [Detection Strategy 3: Know Nothing]()
 
 # Automation Development
-* [Automation SDK Reference]()
-* [Javascript Engine Limitations]()
+* [Automation SDK Reference](https://github.com/CatalystCode/cell-sar/wiki/Scripting-and-Automation)
+* [Javascript Engine Limitations](https://github.com/CatalystCode/cell-sar/wiki/Yate-Javascript-Engine-Limitations)
 
 # Technical Details
 * [Sensor Design Fundamentals]()
