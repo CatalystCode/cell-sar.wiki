@@ -1,7 +1,7 @@
 # Components
 * [Bill of Materials](https://github.com/CatalystCode/cell-sar/wiki/Bill-of-Materials)
-* [Sensor Case Design]()
-* [Assembly Considerations]()
+* [Sensor Case Design](https://github.com/CatalystCode/cell-sar/wiki/Sensor-Case-Design)
+* [Assembly Considerations](https://github.com/CatalystCode/cell-sar/wiki/Assembly-Considerations)
 
 # Installation
 * [Understanding the Software Architecture]()
