@@ -10,9 +10,8 @@
 * [Installing with a Pre-Rolled Image (Raspberry Pi only)]()
 
 # Configuration
-* [Required Configuration Options]()
 * [Search and Rescue Configuration (sar.conf)](https://github.com/CatalystCode/cell-sar/wiki/SAR-Configuration-File)
-* [YateBTS Configuration (ybts.conf)](https://github.com/CatalystCode/cell-sar/wiki/YBTS-Configuration-File)
+* [YateBTS Configuration (ybts.conf)](https://github.com/CatalystCode/cell-sar/wiki/YBTS-Configuration-File-(ybts.conf))
 * [OCP Configuration (UserConfig.txt)](https://github.com/CatalystCode/cell-sar/wiki/OCP-Configuration-File)
 
 # Usage
@@ -26,6 +25,6 @@
 * [Javascript Engine Limitations](https://github.com/CatalystCode/cell-sar/wiki/Yate-Javascript-Engine-Limitations)
 
 # Technical Details
-* [Sensor Design Fundamentals]()
+* [Sensor Design Fundamentals](https://github.com/CatalystCode/cell-sar/wiki/Sensor-Fundamentals)
 * [Message Protocol Description](https://github.com/CatalystCode/cell-sar/wiki/Message-Protocol-Description)
 * [DJI Flight Controller-to-Sensor Communication Reference](https://github.com/CatalystCode/cell-sar/wiki/DJI-Flight-Controller-to-Sensor-Communication-Reference)
