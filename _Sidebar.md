@@ -6,8 +6,8 @@
 # Installation
 * [Understanding the Software Architecture](https://github.com/CatalystCode/cell-sar/wiki/Understanding-the-Software-Architecture)
 * [Building on an Existing Platform](https://github.com/CatalystCode/cell-sar/wiki/Building-on-an-Existing-Platform)
-* [Building using SAR Bootstrap (Raspberry Pi only)]()
-* [Installing with a Pre-Rolled Image (Raspberry Pi only)]()
+* [Building using SAR Bootstrap (Raspberry Pi only)](https://github.com/CatalystCode/cell-sar/wiki/Building-Using-SAR-Bootstrap)
+* [Installing with a Pre-Rolled Image (Raspberry Pi only)](https://github.com/CatalystCode/cell-sar/wiki/Installing-With-a-Pre-Rolled-Image)
 
 # Configuration
 * [Search and Rescue Configuration (sar.conf)](https://github.com/CatalystCode/cell-sar/wiki/SAR-Configuration-File)
