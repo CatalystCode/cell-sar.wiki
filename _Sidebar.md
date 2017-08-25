@@ -5,7 +5,7 @@
 
 # Installation
 * [Understanding the Software Architecture](https://github.com/CatalystCode/cell-sar/wiki/Understanding-the-Software-Architecture)
-* [Building on an Existing Platform]()
+* [Building on an Existing Platform](https://github.com/CatalystCode/cell-sar/wiki/Building-on-an-Existing-Platform)
 * [Building using SAR Bootstrap (Raspberry Pi only)]()
 * [Installing with a Pre-Rolled Image (Raspberry Pi only)]()
 
