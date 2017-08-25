@@ -59,3 +59,7 @@ Other key files for the automation and their respective responsibilities are lis
 | **sar_config.js** | Responsible for loading sar.conf and maintaining the configuration state. |
 | **utils.js** | utility functions used throughout the automation. |
 | **javascript.js** | manual implementations of Javascript objects and methods that are missing from Yate's implementation. |
+
+## Dependency Diagram
+
+![](https://raw.githubusercontent.com/CatalystCode/cell-sar/master/javascript-dependency-diagram.png?token=AET3i2chPNTjQR5VQpY8BPvVV_lZ4_aVks5ZqXUlwA%3D%3D)
