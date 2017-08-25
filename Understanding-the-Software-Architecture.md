@@ -22,15 +22,7 @@ For more details on how these pieces of software work without our modifications,
 
 Based on the [nib.js example](http://wiki.yatebts.com/index.php/Network_in_a_PC) provided with YateBTS, the Search and Rescue Automation scripts [here](https://github.com/CatalystCode/cell-sar/tree/master/bts/yatebts/sar) are responsible for the behavior of the GSM network. 
 
-|File | Responsibility |
-|:----|----------------|
-| **searchandrescue.js** | skeleton file for adding custom behavior to the existing automation by implementing pre-defined callbacks|
-| **sar_lib.js** | defines the overall behavior of the network and ties the other automation files together. This file reacts to Messages routed through the Yate Engine and provides the SDK for writing code in searchandrescue.js |
-| **subscribers.js** | Maintains the subscribers to the network (normally only one, but can support multiple). Things like registering users and allow/deny lists are maintained here. |
-| **sms.js** | Responsible for creating, routing, and sending sms messages through the GSM network. |
-| **sar_config.js** | Responsible for loading sar.conf and maintaining the configuration state. |
-| **utils.js** | utility functions used throughout the automation. |
-| **javascript.js** | manual implementations of Javascript objects and methods that are missing from Yate's implementation. |
+See [Scripting and Automation](https://github.com/CatalystCode/cell-sar/wiki/Scripting-and-Automation) for more details.
 
 ### Yate and YateBTS Modifications
 
