@@ -1,3 +1,5 @@
+**NOTE: Before implementing any javascript in this environment, please check out some of the [limitations](https://github.com/CatalystCode/cell-sar/wiki/Yate-Javascript-Engine-Limitations) to yate's javascript implementation.**
+
 ## searchandrescue.js
 
 The Search and Rescue automation is encapsulated into a set of common functionality, including basic handlers for device location events and SMS events, as well as a device registry. Extending custom automation into the system is trivial when using sar_lib.js. Below is an annotated example of the extensible automation framework:
