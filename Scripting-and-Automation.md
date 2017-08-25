@@ -1,3 +1,5 @@
+## searchandrescue.js
+
 The Search and Rescue automation is encapsulated into a set of common functionality, including basic handlers for device location events and SMS events, as well as a device registry. Extending custom automation into the system is trivial when using sar_lib.js. Below is an annotated example of the extensible automation framework:
 
 ```javascript
@@ -41,3 +43,17 @@ function onSignalReceived(subscriber, TA, TE, UpRSSI, TxPwr, DnRSSIdBm, time) {
 // Engine.debug(Engine.DebugInfo, "Search and Rescue automation started!");
 initializeSAR(); // MANDATORY, will initialize device registry and start raising events above
 ```
+
+## Files
+
+Other key files for the automation and their respective responsibilities are listed below.
+
+|File | Responsibility |
+|:----|----------------|
+| **searchandrescue.js** | skeleton file for adding custom behavior to the existing automation by implementing pre-defined callbacks|
+| **sar_lib.js** | defines the overall behavior of the network and ties the other automation files together. This file reacts to Messages routed through the Yate Engine and provides the SDK for writing code in searchandrescue.js |
+| **subscribers.js** | Maintains the subscribers to the network (normally only one, but can support multiple). Things like registering users and allow/deny lists are maintained here. |
+| **sms.js** | Responsible for creating, routing, and sending sms messages through the GSM network. |
+| **sar_config.js** | Responsible for loading sar.conf and maintaining the configuration state. |
+| **utils.js** | utility functions used throughout the automation. |
+| **javascript.js** | manual implementations of Javascript objects and methods that are missing from Yate's implementation. |
